@@ -474,6 +474,43 @@ a {
   color: var(--text-light-muted);
 }
 
+/* Visual Showcase Cards */
+.showcase-card {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.showcase-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.showcase-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  background: #0c1118;
+}
+
+.showcase-body {
+  padding: 20px;
+}
+
+.showcase-body h3 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+
+.showcase-body p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
 /* Roadside Banner */
 .roadside-banner {
   background: linear-gradient(135deg, #991b1b 0%, #dc2626 100%);
