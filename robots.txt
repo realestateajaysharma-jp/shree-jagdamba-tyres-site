@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://realestateajaysharma-jp.github.io/shree-jagdamba-tyres-site/sitemap.xml
