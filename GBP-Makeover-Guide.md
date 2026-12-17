@@ -103,7 +103,7 @@ Enable all that apply:
 ### C. WhatsApp Review Request (Send After Every Completed Job)
 > Namaste [Name] ji 🙏 Thank you for visiting *Shree Jagdamba Tyres & Repairs* (Nursery Circle, Vaishali Nagar).  
 > If you liked our service today, please take 15 seconds to leave us a 5-star review on Google—it really helps our local family business grow:  
-> 👉 [Paste your GBP "Ask for reviews" short link here]  
+> 👉 https://g.page/r/CVjUvezHQ4kLEBM/review  
 > Save our number `+91 93513 20497` for any future tyre needs or roadside help!
 
 ---
