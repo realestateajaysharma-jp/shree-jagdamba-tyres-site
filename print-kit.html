@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shree Jagdamba Tyres — Printable Counter Standee &amp; Visiting Card Kit</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", -apple-system, sans-serif;
+      background: #e2e8f0;
+      color: #0f172a;
+      padding: 24px;
+    }
+    .toolbar {
+      max-width: 900px;
+      margin: 0 auto 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0c1118;
+      color: #fff;
+      padding: 14px 20px;
+      border-radius: 12px;
+    }
+    .toolbar button {
+      background: #dc2626;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+    .sheet {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto 24px;
+      background: #ffffff;
+      padding: 14mm;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    /* Page 1: Counter QR Standee */
+    .standee-header {
+      background: #0c1118;
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      border-bottom: 5px solid #dc2626;
+    }
+    .standee-header img {
+      width: 84px;
+      height: 84px;
+      border-radius: 14px;
+      object-fit: cover;
+    }
+    .standee-header h1 {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 2.4rem;
+      margin: 0;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    .standee-header p {
+      margin: 4px 0 0;
+      color: #cbd5e1;
+      font-size: 0.98rem;
+    }
+    .qr-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin: 24px 0;
+    }
+    .qr-box {
+      border: 2px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 24px 18px;
+      text-align: center;
+      background: #f8fafc;
+    }
+    .qr-box.review { border-color: #dc2626; }
+    .qr-box.whatsapp { border-color: #16a34a; }
+    .qr-tag {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+    .qr-box.review .qr-tag { background: #dc2626; }
+    .qr-box.whatsapp .qr-tag { background: #16a34a; }
+    .qr-box h2 {
+      margin: 0 0 8px;
+      font-size: 1.35rem;
+    }
+    .qr-box p {
+      margin: 0 0 16px;
+      color: #475569;
+      font-size: 0.9rem;
+    }
+    .qr-img {
+      width: 190px;
+      height: 190px;
+      margin: 0 auto 12px;
+      padding: 10px;
+      background: #fff;
+      border-radius: 12px;
+      border: 1px solid #cbd5e1;
+    }
+    .standee-footer {
+      background: #0c1118;
+      color: #f1f5f9;
+      border-radius: 14px;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.92rem;
+    }
+    .standee-footer strong { color: #fca5a5; }
+
+    /* Page 2: Visiting Cards (Front & Back) */
+    .cards-title {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 1.7rem;
+      margin: 0 0 12px;
+      text-transform: uppercase;
+    }
+    .card-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16mm;
+      margin-bottom: 16mm;
+    }
+    .biz-card {
+      width: 89mm;
+      height: 51mm;
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px dashed #94a3b8;
+    }
+    .biz-card.front {
+      background: #0c1118;
+      color: #ffffff;
+      border-bottom: 4px solid #dc2626;
+    }
+    .biz-card.back {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+    }
+    .biz-card-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .biz-card-top img {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+    }
+    .biz-card h3 {
+      margin: 0;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+    }
+    .biz-card small {
+      color: #94a3b8;
+      font-size: 0.7rem;
+    }
+    .biz-card-details {
+      font-size: 0.72rem;
+      line-height: 1.45;
+      color: #cbd5e1;
+    }
+    .biz-card.back h4 {
+      margin: 0 0 6px;
+      color: #dc2626;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+    }
+    .biz-card.back ul {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 0.72rem;
+      line-height: 1.45;
+      color: #334155;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .sheet {
+        box-shadow: none;
+        margin: 0;
+        page-break-after: always;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <div>
+      <strong>Shree Jagdamba Tyres — Print Kit</strong> (Page 1: Counter QR Standee • Page 2: Visiting Cards)
+    </div>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <!-- PAGE 1: COUNTER QR STANDEE -->
+  <section class="sheet">
+    <div class="standee-header">
+      <img src="assets/logo.png" alt="Shree Jagdamba Tyres Logo">
+      <div>
+        <h1>Shree Jagdamba Tyres &amp; Repairs</h1>
+        <p>Trusted Since 1995 • Multi-Brand Tyres • Nitrogen Air • Puncture &amp; Roadside Care</p>
+      </div>
+    </div>
+
+    <div class="qr-grid">
+      <div class="qr-box review">
+        <span class="qr-tag">15-Second Feedback</span>
+        <h2>Rate Us on Google ★</h2>
+        <p>Loved our service today? Scan to leave a 5-star review &amp; help our local Jaipur business grow!</p>
+        <img class="qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fshare.google%2FS2C5mGlj5ccQiNmdY" alt="Google Review QR Code">
+        <div><strong>Google Maps &amp; Reviews</strong></div>
+      </div>
+
+      <div class="qr-box whatsapp">
+        <span class="qr-tag">Save Our Number</span>
+        <h2>WhatsApp for Tyres &amp; Help</h2>
+        <p>Scan to chat for instant tyre prices, stock check, or nearby roadside puncture assistance.</p>
+        <img class="qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fwa.me%2F919351320497" alt="WhatsApp QR Code">
+        <div><strong>+91 93513 20497</strong></div>
+      </div>
+    </div>
+
+    <div class="standee-footer">
+      <div>
+        <strong>Shop No. 2, A-Block, Nursery Circle</strong>, Vaishali Nagar, Jaipur 302021
+      </div>
+      <div>
+        Open All 7 Days: <strong>8:00 AM – 9:00 PM</strong> &nbsp;|&nbsp; UPI &amp; Cards Accepted
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: VISITING CARDS -->
+  <section class="sheet">
+    <div>
+      <h2 class="cards-title">Visiting Card Layout (Standard 89mm × 51mm — Front &amp; Back)</h2>
+      <div class="card-pair">
+        <div class="biz-card front">
+          <div class="biz-card-top">
+            <img src="assets/logo.png" alt="Logo">
+            <div>
+              <h3>SHREE JAGDAMBA TYRES</h3>
+              <small>श्री जगदम्बा टायर • Trusted Since 1995</small>
+            </div>
+          </div>
+          <div class="biz-card-details">
+            <div><strong>Mobile / WhatsApp:</strong> +91 93513 20497</div>
+            <div><strong>Landline:</strong> 0141 404 2485</div>
+            <div><strong>Address:</strong> Shop No. 2, A-Block, Nursery Circle, Vaishali Nagar, Jaipur 302021</div>
+          </div>
+        </div>
+
+        <div class="biz-card back">
+          <div>
+            <h4>Our Products &amp; Services</h4>
+            <ul>
+              <li>Multi-Brand Car, SUV, Bike &amp; Commercial Tyres</li>
+              <li>Tubeless &amp; Tube Puncture Repair (Electric Tools)</li>
+              <li>Pure Nitrogen Air &amp; Wheel Balancing</li>
+              <li>Doorstep &amp; Nearby Roadside Tyre Assistance</li>
+              <li>Engine Oil, Lubricants, Auto Parts &amp; Bicycles</li>
+            </ul>
+          </div>
+          <div style="font-size: 0.72rem; font-weight: 700; color: #0f172a;">
+            Open All 7 Days: 8:00 AM – 9:00 PM • UPI &amp; Cards Accepted
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="border-top: 1px solid #e2e8f0; padding-top: 16px; color: #475569; font-size: 0.88rem;">
+      <strong>Print Tip:</strong> Open this file in Chrome, click <em>Print / Save as PDF</em>, set Margins to <em>None</em>, and enable <em>Background graphics</em>. Print Page 1 on 300 GSM A4 card for your counter standee, and share Page 2 with your local printer for 500 visiting cards.
+    </div>
+  </section>
+
+</body>
+</html>
